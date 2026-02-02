@@ -1,0 +1,18 @@
+<model-viewer src="Position.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" camera-orbit="-37.6deg 43.36deg 0.2995m" field-of-view="30deg" auto-rotate>
+    <button class="Hotspot" slot="hotspot-1" data-position="-0.10495258731781862m 0.3891829815066012m -0.2338020218929568m" data-normal="-0.832347016584828m 0.38969308610590564m 0.39412909385579714m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Bubble Bumpers </div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="-0.07831435107782778m 0.4166709764896684m -0.2789746028238262m" data-normal="0.5171950447318262m 0.5453500747285593m 0.6596230603142975m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Attachment Hook </div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="-0.08117083506244513m 0.4042916658257612m -0.32047983187201917m" data-normal="0.8414764303859582m -0.4647493177336053m -0.27554580158488023m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Universal Clip</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
